@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* Light-First Executive Daylight Palette */
+@theme inline {
+  --color-ink: #ffffff;
+  --color-panel: #f4f7fc;
+  --color-line: #dce4f0;
+  --color-text: #0d1b2a;
+  --color-muted: #4b5a6e;
+  --color-accent: #0d9488;
+  --color-accent2: #1746d6;
+  --font-display: var(--f-display), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--f-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; background: var(--color-ink); }
+body { background: var(--color-ink); color: var(--color-text); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--color-accent2); color: #ffffff; }
+
+.h-display { font-family: var(--font-display); font-weight: 700; letter-spacing: -0.03em; line-height: 1.06; }
+
+/* One orchestrated load sequence for the hero headline */
+.rise { display: inline-block; opacity: 0; transform: translateY(0.5em); animation: rise 0.8s cubic-bezier(.2,.8,.2,1) forwards; }
+@keyframes rise { to { opacity: 1; transform: none; } }
+
+.sheen {
+  background: linear-gradient(115deg, #1746d6 0%, #1d4ed8 55%, #0d9488 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 26px -6px rgba(23, 70, 214, 0.35);
+}
+
+.text-sheen {
+  background: linear-gradient(115deg, #1746d6 0%, #0d9488 90%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise { animation: none; opacity: 1; transform: none; }
+}
