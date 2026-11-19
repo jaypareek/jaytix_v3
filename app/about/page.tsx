@@ -4,7 +4,7 @@ import { OFFICES } from "@/lib/data";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "JaytiX is a single partner for structuring, marketing, finance and technology, with branches in Dubai and India.",
+  description: "JaytiX is a single partner for structuring, marketing, finance and technology!",
   alternates: { canonical: "/about" },
 };
 
