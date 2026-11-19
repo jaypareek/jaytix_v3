@@ -14,7 +14,7 @@ export default function Home() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:py-24 lg:grid-cols-[1.12fr_0.95fr]">
           <div>
             <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-line bg-panel px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-[#1746d6]">
-              Branches in Dubai and India · Global Network
+              Global Presence · Worldwide Network
             </p>
             <h1 className="h-display text-[clamp(2.4rem,5vw,4.25rem)]">
               {WORDS.map((w, i) => (
