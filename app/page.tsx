@@ -27,7 +27,7 @@ export default function Home() {
               </span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-muted">
-              One partner for company structuring, marketing, financial consultancy and technology &amp; blockchain. With branches in Dubai and India, we build around your goals and get you ready for global markets.
+              One partner for company structuring, marketing, financial consultancy and technology &amp; blockchain. With branches in Dubai and India, we build around your goals and get you ready for what comes next.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Link href="/services" className="sheen rounded-full px-7 py-3.5 font-semibold text-white transition-transform hover:scale-[1.03]">
@@ -57,7 +57,7 @@ export default function Home() {
       <section aria-label="JaytiX at a glance" className="border-b border-line bg-panel py-10">
         <div className="mx-auto grid max-w-6xl grid-cols-2 gap-6 px-5 md:grid-cols-4">
           <div className="rounded-2xl border border-line bg-ink p-6 shadow-sm">
-            <b className="h-display block text-3xl text-[#1746d6]">100,000+</b>
+            <b className="h-display block text-3xl text-[#1746d6]">10+</b>
             <span className="mt-1 block text-sm text-muted">Clients served by our team</span>
           </div>
           <div className="rounded-2xl border border-line bg-ink p-6 shadow-sm">
